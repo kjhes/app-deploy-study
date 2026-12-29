@@ -1,0 +1,9 @@
+.vs/
+x64/
+*.exe
+*.pdb
+*.obj
+*.ilk
+.env
+node_modules/
+__pycache__/
